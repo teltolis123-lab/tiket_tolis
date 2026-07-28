@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      Phase 4 uses a local HTTP FastAPI server on a private LAN.
+      MainActivity separately restricts WebView navigation to the configured
+      server origin. Upgrade to HTTPS when the deployment architecture supports it.
+    -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

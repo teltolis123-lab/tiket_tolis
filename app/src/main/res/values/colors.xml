@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pln_primary">#087C96</color>
+    <color name="pln_primary_dark">#05667D</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="background">#F4F7FB</color>
+    <color name="text_primary">#183246</color>
+    <color name="text_muted">#667B8C</color>
+</resources>
